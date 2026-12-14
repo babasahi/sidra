@@ -1,14 +1,27 @@
-# Sidra
+# Sidra 🌳
 
-Sidra is an interactive crowdsourced map for [Sidr](https://en.wikipedia.org/wiki/Ziziphus_spina-christi) trees in Mauritania.
-[link](https://sidra-61794.web.app)
+An interactive, crowdsourced map of [Sidr](https://en.wikipedia.org/wiki/Ziziphus_spina-christi) trees in Mauritania — a volunteer project to document a tree with deep cultural and ecological roots in the region.
 
-Note: The current version is just a demo built with [Flutter](https://github.com/flutter/flutter) web.
+**Live:** [sidra-61794.web.app](https://sidra-61794.web.app)
 
-## Milestones
+> Current version is a demo built with [Flutter Web](https://github.com/flutter/flutter).
 
-- [x] Interactive map showing list of Sidrs in the region.
-- [ ] The ability for visitors to add new Sidr locations.
-- [ ] Google Maps instead of OpenStreetMap (For satellite Mode).
-- [ ] About page.
-- [ ] Rewrite in [React.js](https://github.com/facebook/react) (For better loading time and SEO).
+## Roadmap
+
+- [x] Interactive map showing known Sidr locations
+- [ ] Let visitors add new Sidr locations themselves
+- [ ] Satellite view (Google Maps instead of OpenStreetMap)
+- [ ] About page
+- [ ] Rewrite in [React](https://github.com/facebook/react) for faster loads and better SEO
+
+## Tech stack
+
+- Flutter Web
+- Firebase (hosting)
+
+## Running locally
+
+```bash
+flutter pub get
+flutter run -d chrome
+```
